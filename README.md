@@ -16,3 +16,10 @@ Keywords: Trauma, mortality prediction, deep neural network, Mortality AT ICU
 [A statistically rigorous deep neural network approach to predict mortality in trauma patients admitted to the intensive care unit](https://doi.org/10.1097/TA.0000000000002888) · [Hugging Face project page](https://huggingface.co/spaces/BukhariLab/DeepFLAIM) · [Bukhari Lab portfolio](https://github.com/bukharilab)
 
 **Trustworthy AI by Design — from data to deployment and beyond.**
+
+## Explore this research
+
+<a href="https://huggingface.co/spaces/BukhariLab/DeepFLAIM"><img src="https://github.com/bukharilab/bukharilab/raw/refs/heads/main/research-logo-DeepFLAIM.svg" width="250" alt="Deep-FLAIM project identity"></a>
+
+[![Hugging Face project](https://img.shields.io/badge/Hugging_Face-Project-DBA238?style=flat&logo=huggingface&logoColor=white)](https://huggingface.co/spaces/BukhariLab/DeepFLAIM) [![Research Atlas](https://img.shields.io/badge/Research-Atlas-1D6670?style=flat&logo=huggingface&logoColor=white)](https://huggingface.co/spaces/BukhariLab/ResearchAtlas)
+
