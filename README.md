@@ -11,4 +11,8 @@ Keywords: Trauma, mortality prediction, deep neural network, Mortality AT ICU
 
 ## Contributors: Fahad Shabbir Ahmed. MD, Liaqat Ali. MS, Bellal A. Joseph. MD, FACS, Asad Ikram. MD, Raza-ul-Mustafa. MS, Syed Ahmad Chan Bukhari. PhD
 
+## Research resource
 
+[A statistically rigorous deep neural network approach to predict mortality in trauma patients admitted to the intensive care unit](https://doi.org/10.1097/TA.0000000000002888) · [Hugging Face project page](https://huggingface.co/spaces/BukhariLab/DeepFLAIM) · [Bukhari Lab portfolio](https://github.com/bukharilab)
+
+**Trustworthy AI by Design — from data to deployment and beyond.**
